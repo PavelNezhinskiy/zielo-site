@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --g: #61B01F;
+  --b: #01315C;
+  --y: #CAAE11;
+  --sky: #6AB2E4;
+  --g-light: #f0f8e6;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: #1a2a0f;
+  overflow-x: hidden;
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-block bg-[#61B01F] text-white px-8 py-3.5 rounded-full font-medium text-base
+           transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-green-500/20
+           hover:bg-[#4f960f];
+  }
+  .section-tag {
+    @apply inline-block text-xs font-medium tracking-widest uppercase text-[#61B01F] mb-3;
+  }
+  .section-title {
+    @apply font-serif text-4xl md:text-5xl text-[#01315C] leading-tight tracking-tight mb-4;
+  }
+  .fade-in {
+    @apply opacity-0 translate-y-5 transition-all duration-700 ease-out;
+  }
+  .fade-in.visible {
+    @apply opacity-100 translate-y-0;
+  }
+}
